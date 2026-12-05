@@ -7,7 +7,7 @@ with open("chunks.json", encoding="utf-8") as f:
     chunks = json.load(f)
 print("Chunks:", len(chunks))
 
-model = SentenceTransformer("all-MiniLM-L6-v2")
+model = SentenceTransformer("paraphrase-multilingual-MiniLM-L12-v2")
 
 texts = [c["text"] for c in chunks]
 vectors = model.encode(texts, batch_size=64, show_progress_bar=True)

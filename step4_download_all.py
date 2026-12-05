@@ -21,7 +21,7 @@ for n, vid in enumerate(ids, start=1):
         continue
 
     try:
-        snippets = api.fetch(vid, languages=["en"])
+        snippets = api.fetch(vid, languages=["en","hi"])
         events = [
             {"tStartMs": int(s.start * 1000), "segs": [{"utf8": s.text}]}
             for s in snippets
